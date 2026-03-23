@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Obrigado Pela Atenção</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #0f172a;
+      color: white;
+    }
+
+    h1 {
+      font-size: 4rem;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+
+    .video-container {
+      width: 80%;
+      max-width: 800px;
+      aspect-ratio: 16/9;
+      background: #1e293b;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Obrigado Pela Atenção!</h1>
+
+  <div class="video-container">
+    <!-- Cole o link do seu vídeo abaixo -->
+    <iframe 
+      src="https://www.youtube.com/embed/qFAGft036bg" 
+      title="YouTube video"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+
+    <!-- Se ainda aparecer erro, abra o arquivo com internet ativa ou use um navegador como Chrome -->
+  </div>
+
+</body>
+</html>
